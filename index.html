@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Based Farming Advisor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js inclusion -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1>Weather Based Farming Advisor 🌾</h1>
+            <p class="subtitle">Get real-time weather insights, 5-day forecasts, and smart crop recommendations.</p>
+        </header>
+
+        <section class="input-section card fade-in">
+            <div class="search-box">
+                <span class="search-icon">📍</span>
+                <input type="text" id="city-input" placeholder="Enter your city (e.g. Ludhiana)" autocomplete="off">
+                <button id="search-btn">Search</button>
+            </div>
+        </section>
+
+        <div id="loading-message" class="hidden loading fade-in">
+            <div class="spinner"></div>
+            <span>Loading weather data...</span>
+        </div>
+
+        <div id="error-message" class="hidden error fade-in">
+            <span class="error-icon">⚠️</span>
+            <span>City not found or API failure. Please check the spelling and try again.</span>
+        </div>
+
+        <section id="weather-section" class="weather-section card hidden fade-in">
+            <h2>Current Weather in <span id="city-name" class="highlight"></span></h2>
+            <div class="weather-content">
+                <div class="weather-icon-container">
+                    <img id="weather-icon" src="" alt="Weather Icon">
+                    <p class="condition-badge" id="weather-condition"></p>
+                </div>
+                <div class="weather-info-grid">
+                    <div class="info-box">
+                        <span class="info-icon">🌡️</span>
+                        <div>
+                            <span class="info-label">Temperature</span>
+                            <span class="info-value"><span id="temperature"></span>°C</span>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <span class="info-icon">💧</span>
+                        <div>
+                            <span class="info-label">Humidity</span>
+                            <span class="info-value"><span id="humidity"></span>%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="forecast-section" class="forecast-section card hidden fade-in">
+            <h2>5-Day Weather Forecast</h2>
+            <div class="chart-container">
+                <canvas id="forecastChart"></canvas>
+            </div>
+        </section>
+
+        <section id="recommendation-section" class="recommendation-section card hidden fade-in">
+            <h2>Crop Recommendations</h2>
+            <ul id="crop-list" class="crop-list"></ul>
+
+            <div class="advice-grid">
+                <div class="advice-box">
+                    <span class="info-icon">🚰</span>
+                    <div>
+                        <span class="info-label">Water Needed</span>
+                        <span class="info-value" id="water-advice"></span>
+                    </div>
+                </div>
+                <div class="advice-box">
+                    <span class="info-icon">🧪</span>
+                    <div>
+                        <span class="info-label">Pesticide Risk</span>
+                        <span class="info-value" id="pesticide-advice"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="farming-tips">
+                <div class="tips-header">
+                    <span class="tips-icon">💡</span>
+                    <h3>Farming Tips</h3>
+                </div>
+                <p id="tips-text">Search for a city to get tailored farming tips based on its weather conditions.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Weather Based Farming Advisor</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
