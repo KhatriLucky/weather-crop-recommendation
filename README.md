@@ -2,6 +2,10 @@
 
 A modern, responsive web application designed to empower farmers by providing real-time weather insights and smart, data-driven crop recommendations.
 
+## Live Demo
+
+https://weather-crop-recommendation.vercel.app
+
 ## ✨ Features
 
 - **Real-Time Weather Data:** Fetches live weather conditions including temperature, humidity, and atmospheric conditions using the OpenWeather API.
