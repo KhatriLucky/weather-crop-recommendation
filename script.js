@@ -1,4 +1,4 @@
-const api = process.env.API_KEY;
+const API_KEY= "3a2ae5fd3bb7d6e0a2107e7b05d5dfe5";
 
 // 1. Selecting DOM Elements
 const cityInput = document.getElementById('city-input');
@@ -18,7 +18,7 @@ const weatherConditionEl = document.getElementById('weather-condition');
 
 // Recommendation fields
 const cropListEl = document.getElementById('crop-list');
-const tipsTextEl = document.getElementById('tips-text');g
+const tipsTextEl = document.getElementById('tips-text');
 const waterAdviceEl = document.getElementById('water-advice');
 const pesticideAdviceEl = document.getElementById('pesticide-advice');
 
